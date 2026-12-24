@@ -1,0 +1,1063 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑科社区_科技发烧友交流平台_极客数码极速测评社区</title>
+<meta name="description" content="黑科社区是面向科技发烧友的中文交流平台，汇聚数码极速测评、开源硬件、AI 极客与装机经验分享，这里有真实口碑与社区共创的极客内容。">
+<meta name="keywords" content="黑科社区,科技发烧友,数码测评,极客社区">
+<meta name="theme-color" content="#0d5c63">
+<link rel="canonical" href="https://www.heike-community.example/">
+<meta property="og:title" content="黑科社区_科技发烧友交流平台_极客数码极速测评社区">
+<meta property="og:description" content="黑科社区汇聚科技发烧友，分享数码极速测评、开源硬件、AI 极客与装机经验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑科社区",
+  "alternateName": "黑科社区科技发烧友交流平台",
+  "url": "https://www.heike-community.example/",
+  "description": "黑科社区是面向科技发烧友的中文交流平台，汇聚数码极速测评、开源硬件、AI 极客与装机经验分享。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑科社区",
+    "url": "https://www.heike-community.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0d5c63;
+  --brand-2:#12a39c;
+  --brand-3:#7fe3d6;
+  --accent:#ff8a3d;
+  --ink:#12232e;
+  --ink-2:#3c4f5c;
+  --line:#dbe4e8;
+  --bg:#f3f7f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(13,92,99,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:1.65rem}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand-2),var(--accent));z-index:99;transition:width .15s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;flex:0 0 auto;
+}
+.logo .dot{width:.8rem;height:.8rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));box-shadow:0 0 0 4px rgba(18,163,156,.15)}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  font-size:.94rem;font-weight:600;color:var(--ink-2);
+}
+.nav a:hover,.nav a.active{background:rgba(18,163,156,.12);color:var(--brand)}
+.nav a.active{box-shadow:inset 0 0 0 1px rgba(18,163,156,.35)}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.search{position:relative;flex:0 1 230px}
+.search input{
+  width:100%;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(18,163,156,.18)}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 15% -10%,rgba(127,227,214,.45),transparent 60%),
+             linear-gradient(160deg,#0d5c63 0%,#0a4249 60%,#12232e 100%);
+  color:#eafaf7;padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;height:420px;
+  background:radial-gradient(circle at center,rgba(255,138,61,.28),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);color:#fff;margin-bottom:.5rem}
+.hero h1 span{color:var(--brand-3)}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;color:var(--brand-3);
+}
+.hero p{color:#cfe8e5;max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  background:var(--accent);color:#25180c;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,138,61,.35)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:rgba(255,255,255,.08);color:#eafaf7;border-color:rgba(255,255,255,.35)}
+.btn.ghost:hover{background:rgba(255,255,255,.18);box-shadow:none}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--brand-3)}
+.hero-stats small{color:#b9d8d4;font-size:.78rem}
+
+/* 通用 section */
+section{padding:3.5rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2)}
+
+/* 数据条 */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-2.6rem;position:relative;z-index:2}
+.fact{
+  background:var(--card);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);
+  border-top:3px solid var(--brand-2);
+}
+.fact b{display:block;font-size:1.5rem;color:var(--brand)}
+.fact span{font-size:.86rem;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .45s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card .body{padding:1.1rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:rgba(18,163,156,.12);border-radius:999px;padding:.15rem .65rem;margin-bottom:.6rem;
+}
+.card .body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.meta{display:flex;gap:.7rem;font-size:.8rem;color:#6a7d88;align-items:center;flex-wrap:wrap}
+.actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  transition:all .18s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.liked{background:var(--accent);border-color:var(--accent);color:#25180c;font-weight:700}
+.chip.saved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.chip.copied{background:var(--brand-3);border-color:var(--brand-3);color:#0a4249;font-weight:700}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  cursor:pointer;font-size:.88rem;font-weight:600;color:var(--ink-2);transition:all .18s ease;
+}
+.filter-chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-hint{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.4em}
+.search-hint b{color:var(--brand)}
+.empty-note{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);text-align:center;color:var(--ink-2)}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--brand-3)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.7rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(18,163,156,.16);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand-2);display:block}
+.timeline h3{margin:.2rem 0 .3rem;font-size:1.05rem}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 双栏内容 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.panel img{border-radius:10px;margin-bottom:1rem}
+
+/* 统计 */
+.meter{margin-bottom:1rem}
+.meter .lab{display:flex;justify-content:space-between;font-size:.86rem;font-weight:600;color:var(--ink-2)}
+.meter .bar{height:.55rem;background:#e6eef0;border-radius:999px;overflow:hidden;margin-top:.35rem}
+.meter .bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--brand-2),var(--brand));transition:width 1.1s ease}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fbfa}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .2s ease}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-list{list-style:none;margin:0 0 1rem;padding:0}
+.comment-list li{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+.avatar{
+  width:2.4rem;height:2.4rem;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;
+}
+.comment-list b{font-size:.9rem}
+.comment-list p{font-size:.9rem;color:var(--ink-2);margin:.1rem 0 0}
+.comment-more{background:none;border:0;color:var(--brand-2);font-weight:700;cursor:pointer;padding:0;font-size:.9rem}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(140deg,#0d5c63,#12232e);color:#eafaf7;
+  border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-bottom:.4rem}
+.subscribe p{color:#bfdedb;margin:0}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.08);color:#fff;font-size:.95rem;
+}
+.subscribe input::placeholder{color:#9dc2be}
+.subscribe input:focus{outline:none;border-color:var(--brand-3);background:rgba(255,255,255,.16)}
+.form-msg{font-size:.86rem;color:var(--brand-3);width:100%;min-height:1.3em}
+
+/* 页脚 */
+.site-footer{background:#0b1b22;color:#a9c2c6;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a9c2c6}
+.site-footer a:hover{color:var(--brand-3)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d979d}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#12232e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,27,34,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.6rem}
+.modal textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;padding:.8rem;font-family:inherit;font-size:.92rem;resize:vertical}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+.btn.solid{background:var(--brand);color:#fff}
+.btn.line{background:#fff;color:var(--ink-2);border-color:var(--line)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .facts{grid-template-columns:repeat(2,1fr);margin-top:-1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr;padding:1.6rem}
+}
+@media (max-width:768px){
+  section{padding:2.5rem 0}
+  .menu-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 12px 24px rgba(13,92,99,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .search{order:3;flex:1 1 100%}
+  .header-inner{flex-wrap:wrap;padding:.6rem 0}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .hero{padding:3rem 0 3.2rem}
+  .fact b{font-size:1.25rem}
+  h2{font-size:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="黑科社区 首页"><span class="dot" aria-hidden="true"></span>黑科社区</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">社区概况</a></li>
+        <li><a href="#topics" class="nav-link">热门话题</a></li>
+        <li><a href="#labs" class="nav-link">极客实验室</a></li>
+        <li><a href="#news" class="nav-link">社区动态</a></li>
+        <li><a href="#voice" class="nav-link">口碑与评论</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search">
+      <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索黑科社区话题</label>
+      <input id="siteSearch" type="search" placeholder="搜索话题、装备或作者" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Tech Enthusiast Community</span>
+        <h1>黑科社区：<span>科技发烧友</span>的真实交流地</h1>
+        <p>这里不做参数搬运，只做上手后的判断。黑科社区把数码极速测评、开源硬件实验、装机与改造、AI 极客工具放在同一个讨论空间里，让每一个热爱折腾的人都能找到同频的伙伴。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#topics">浏览热门话题</a>
+          <button class="btn ghost" type="button" id="joinBtn">申请加入社区</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="黑科社区极客成员在实验台上测试电路板与数码设备" width="900" height="562" loading="lazy" decoding="async">
+        <div class="hero-stats">
+          <div><b>12.6万</b><small>注册极客</small></div>
+          <div><b>3.8万</b><small>测评与教程</small></div>
+          <div><b>48座</b><small>城市线下据点</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="facts">
+      <div class="fact"><b>2015</b><span>黑科社区创立年份，专注硬核科技讨论</span></div>
+      <div class="fact"><b>92%</b><span>用户评价：测评内容“看完能直接决策”</span></div>
+      <div class="fact"><b>每周 340+</b><span>新增原创测评、拆解与改造实录</span></div>
+      <div class="fact"><b>0 广告软文</b><span>批次溯源与样品来源全程公示</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About Heike</span>
+        <h2>黑科社区是什么样的科技社群</h2>
+        <p>黑科社区起源于一个不足两百人的装机讨论小组，十年间成长为覆盖数码测评、开源硬件、智能家居、AI 工具与复古收藏的综合社区。我们相信技术社区的价值在于过程可复现、结论有边界、经验可迁移。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="黑科社区工作台上摆放的笔记本电脑与拆机工具" width="900" height="560" loading="lazy" decoding="async">
+          <h3>从讨论到可复现的实验</h3>
+          <p>在黑科社区，一条测评帖必须交代样品来源、固件版本、测试环境与失败的尝试。我们的审核团队会抽查关键数据，也会标记“环境依赖型结论”，提醒读者不要简单套用。正因如此，很多新手第一次装机器、第一次刷机、第一次改散热，都会先来这里翻旧帖。</p>
+          <p>社区内部长期运行的“黑科实验室”计划，会把网友提出的疑问整理成测试清单。例如一台机器连续烤机四小时后的温度曲线、不同硅脂的衰减差异、旧手机改造成传感器网关的功耗表现，这些看似细碎的问题，恰恰是真实使用者每天会碰到的。</p>
+        </div>
+        <div>
+          <h3>我们坚持的三件事</h3>
+          <ol>
+            <li><strong>先讲边界，再讲极限。</strong>性能跑到多少不重要，重要的是它在什么条件下稳定、代价是什么。</li>
+            <li><strong>把折腾成本写清楚。</strong>黑科社区要求作者标注时间、耗材与失败率，让动手之前心里有数。</li>
+            <li><strong>允许保留不同意见。</strong>同一件产品在不同使用场景下结论不同，评论区允许并鼓励基于实测的反对声音。</li>
+          </ol>
+          <p>如果你讨厌“充钱就能变强”的推荐，也厌倦了只看跑分的评测，黑科社区可能正好适合你。我们不为任何品牌背书，只分享亲手验证过的经验。</p>
+          <img src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=900&q=70" alt="黑科社区成员展示开源硬件开发板与焊接工具" width="900" height="560" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Topics</span>
+        <h2>黑科社区热门话题：检索与筛选</h2>
+        <p>按方向筛选你关心的内容，也可以直接用右上角搜索框过滤。每篇帖子都由社区成员原创，带有完整测试条件说明。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题分类筛选">
+        <button class="filter-chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="filter-chip" data-cat="digital" aria-pressed="false">数码测评</button>
+        <button class="filter-chip" data-cat="hardware" aria-pressed="false">开源硬件</button>
+        <button class="filter-chip" data-cat="build" aria-pressed="false">装机改造</button>
+        <button class="filter-chip" data-cat="ai" aria-pressed="false">AI 极客</button>
+      </div>
+
+      <p class="search-hint" id="searchHint">当前展示 <b id="countNum">6</b> 个话题。</p>
+
+      <div class="grid grid-3" id="topicGrid">
+
+        <article class="card" data-cat="digital" data-keywords="便携屏 数码测评 显示 色准">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=70" alt="黑科社区成员对便携屏进行色准与亮度实测" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="body">
+            <span class="tag">数码测评</span>
+            <h3>便携屏色准横评：六款 16 英寸面板的实测差异</h3>
+            <p>同一套校色仪、同一环境光条件下，六款便携屏的表面处理与驱动板调校带来明显分化。帖内提供了失败的校准参数，以及为什么“标称色域”和实际观感会脱节。</p>
+            <div class="meta"><span>作者：老蟹</span><span>阅读 2.1万</span></div>
+            <div class="actions">
+              <button class="chip like" type="button"><span aria-hidden="true">♥</span> 点赞 <b class="num">326</b></button>
+              <button class="chip save" type="button">收藏</button>
+              <button class="chip copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hardware" data-keywords="开源硬件 温控 物联网 固件">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1553406830-ef2513450d76?auto=format&fit=crop&w=800&q=70" alt="黑科社区开源硬件项目中的温控电路与开发板" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="body">
+            <span class="tag">开源硬件</span>
+            <h3>用一块开发板做机房温控：三个月稳定性复盘</h3>
+            <p>从选型、传感器标定到断网续传，作者记录了完整三个月运行数据，并坦白了两次意外重启的原因。附开源固件与接线图，适合想要长期运行的读者参考。</p>
+            <div class="meta"><span>作者：电阻不炸</span><span>阅读 1.4万</span></div>
+            <div class="actions">
+              <button class="chip like" type="button"><span aria-hidden="true">♥</span> 点赞 <b class="num">214</b></button>
+              <button class="chip save" type="button">收藏</button>
+              <button class="chip copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="build" data-keywords="装机 散热 风道 静音">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=70" alt="黑科社区装机改造案例中的机箱风道与散热风扇布局" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="body">
+            <span class="tag">装机改造</span>
+            <h3>静音与温度的两难：小机箱风道改造手记</h3>
+            <p>换了三次风扇排布后，作者才找到兼顾噪声与温度的组合。帖子给出了不同转速下的噪声记录，也解释了为什么一味加大风量反而让硬盘位更热。</p>
+            <div class="meta"><span>作者：静音党</span><span>阅读 1.8万</span></div>
+            <div class="actions">
+              <button class="chip like" type="button"><span aria-hidden="true">♥</span> 点赞 <b class="num">287</b></button>
+              <button class="chip save" type="button">收藏</button>
+              <button class="chip copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ai" data-keywords="AI 极客 本地部署 推理 显卡">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=70" alt="黑科社区AI极客在本地部署大模型时的终端界面" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="body">
+            <span class="tag">AI 极客</span>
+            <h3>本地推理选卡指南：从功耗预算倒推硬件方案</h3>
+            <p>不追新不追贵，先算长期电费再谈模型尺寸。作者比较了不同显存配置在量化模型下的表现，并分享了几条踩过的坑，清楚标注哪些结论依赖特定驱动版本。</p>
+            <div class="meta"><span>作者：算力不足</span><span>阅读 2.6万</span></div>
+            <div class="actions">
+              <button class="chip like" type="button"><span aria-hidden="true">♥</span> 点赞 <b class="num">402</b></button>
+              <button class="chip save" type="button">收藏</button>
+              <button class="chip copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="digital" data-keywords="耳机 音频 数码测评 降噪">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=70" alt="黑科社区成员测试头戴式耳机降噪与续航表现" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="body">
+            <span class="tag">数码测评</span>
+            <h3>通勤耳机降噪实测：地铁与公交上的真实差距</h3>
+            <p>把测试搬到真实通勤线路上，发现实验室数据最好的那款在低频振动环境中并不占优。作者还补充了佩戴两小时后的闷热感评价，这类体验往往被忽略。</p>
+            <div class="meta"><span>作者：早高峰</span><span>阅读 9,860</span></div>
+            <div class="actions">
+              <button class="chip like" type="button"><span aria-hidden="true">♥</span> 点赞 <b class="num">163</b></button>
+              <button class="chip save" type="button">收藏</button>
+              <button class="chip copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hardware" data-keywords="复古 收藏 电子 修复">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="黑科社区复古电子设备收藏与主板修复过程" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="body">
+            <span class="tag">开源硬件</span>
+            <h3>旧主板修复记：电容更换与走线修补的耐心活</h3>
+            <p>一台被判定“无维修价值”的老设备，经过逐点排查重新点亮。帖内附有问题定位的思路，也提醒读者注意老旧电源的隐患，每一步都有照片记录。</p>
+            <div class="meta"><span>作者：焊台常客</span><span>阅读 7,420</span></div>
+            <div class="actions">
+              <button class="chip like" type="button"><span aria-hidden="true">♥</span> 点赞 <b class="num">138</b></button>
+              <button class="chip save" type="button">收藏</button>
+              <button class="chip copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的话题，换个关键词试试，例如“散热”“耳机”“本地部署”。</p>
+    </div>
+  </section>
+
+  <section id="labs" style="background:#eaf3f2">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Heike Labs</span>
+        <h2>极客实验室：社区共创的测试能力</h2>
+        <p>黑科社区的许多结论并非单人心得，而是来自成员共用的测试设备与统一流程。我们把这些方法公开，目的是让每个人都能复核别人的结果。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3>统一测试环境，减少“玄学”争议</h3>
+          <p>实验室常备恒温环境、声级计、热成像仪与功耗记录设备。任何一位社区成员提出的争议点，都可以申请复测并公开原始数据。去年围绕“笔记本垫高到底有没有用”的争论，最终以四组对照实验收尾，结论被大量读者收藏引用。</p>
+          <div class="meter" data-val="88"><div class="lab"><span>测试流程可复现度</span><span>88%</span></div><div class="bar"><i></i></div></div>
+          <div class="meter" data-val="76"><div class="lab"><span>原始数据公开率</span><span>76%</span></div><div class="bar"><i></i></div></div>
+          <div class="meter" data-val="93"><div class="lab"><span>读者认为结论可信</span><span>93%</span></div><div class="bar"><i></i></div></div>
+        </div>
+        <div class="panel">
+          <h3>正在进行的社区共创项目</h3>
+          <ul>
+            <li><strong>低碳家庭网关：</strong>把闲置旧设备改造成能耗监控节点，目前已有 27 位成员参与代码贡献。</li>
+            <li><strong>二手存储设备筛查手册：</strong>整理 SMART 数据与实测写入量的对照经验，帮助读者识别隐患盘。</li>
+            <li><strong>小空间静音方案库：</strong>收集宿舍、公寓、书房三类场景下的散热与降噪组合。</li>
+            <li><strong>新手装机避坑清单：</strong>由老成员汇总常见兼容性问题的排查顺序。</li>
+          </ul>
+          <p>参与方式很简单：在相关帖子下留言说明你的设备与测试条件，通过审核后即可领取实验指引。黑科社区不收取任何参与费用，成果一并开源。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Community News</span>
+        <h2>社区动态与近期活动</h2>
+        <p>从线上讨论到线下据点，黑科社区的节奏由成员的实际需求推动。以下是最近一段时间的动态记录。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>第三十七期“拆机夜”线上直播完成</h3>
+          <p>本期主题是移动设备的可维修性评估，四位主播同步拆解并向观众解释结构胶与排线布局。直播回放已整理成图文版，附完整的工具清单与替代方案。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>“旧设备新生”征集收到 214 份投稿</h3>
+          <p>投稿涵盖旧笔记本改家庭服务器、老旧音箱换单元、报废显示器改副屏等方向。评审团的筛选标准是改造后的实际使用时长，而非外观是否漂亮。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <h3>四座城市线下据点完成设备升级</h3>
+          <p>杭州、成都、武汉与西安的黑科社区线下据点补充了焊接工位与功耗测试设备，成员可预约使用。每月最后一个周末固定开放，需提前在帖子下登记。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <h3>内容规范修订：强化样品来源标注</h3>
+          <p>新版规范要求所有涉及硬件对比的帖子注明样品获取方式，并区分长期使用体验与短期上手结论。社区希望以此减少“场景不匹配导致的误导”。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="voice">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2>成员口碑与讨论声音</h2>
+        <p>来自黑科社区不同阶段的成员反馈，既有对内容的肯定，也有对改进点的直接建议。</p>
+      </div>
+      <div class="grid grid-3" style="margin-bottom:1.6rem">
+        <div class="card"><div class="body">
+          <span class="tag">装机新手</span>
+          <h3>“第一次装机器没翻车”</h3>
+          <p>照着社区的兼容性清单核对了一遍，避开了几个自己根本想不到的问题。帖子里连螺丝拧多紧都写了，这种细节对新手太友好。</p>
+          <div class="meta"><span>—— 阿沐</span></div>
+        </div></div>
+        <div class="card"><div class="body">
+          <span class="tag">硬件折腾党</span>
+          <h3>“认可他们的边界说明”</h3>
+          <p>很多评测只报最好的数据，黑科社区会写清楚在什么条件下结论不成立。这点看起来不够爽快，但用起来真的很省心。</p>
+          <div class="meta"><span>—— 电阻不炸</span></div>
+        </div></div>
+        <div class="card"><div class="body">
+          <span class="tag">收藏爱好者</span>
+          <h3>“修复帖让我重新动手”</h3>
+          <p>原本打算丢掉的老设备，看完修复流程又捡了回来。社区里愿意慢慢讲排查思路的人，比想象中多。</p>
+          <div class="meta"><span>—— 焊台常客</span></div>
+        </div></div>
+      </div>
+      <div class="comment-box">
+        <h3>最新讨论</h3>
+        <ul class="comment-list">
+          <li>
+            <div class="avatar" aria-hidden="true">蟹</div>
+            <div><b>老蟹</b><p>补充一句：那款便携屏的固件升级后，色准参数需要重新加载，别直接套用旧配置。</p></div>
+          </li>
+          <li>
+            <div class="avatar" aria-hidden="true">静</div>
+            <div><b>静音党</b><p>在 768 粒度的风扇上，扇叶间距比转速更影响听感，这条被很多人忽略了。</p></div>
+          </li>
+          <li class="comment-more-item" hidden>
+            <div class="avatar" aria-hidden="true">算</div>
+            <div><b>算力不足</b><p>本地部署的电费我实测过，长期跑满确实比想象中贵，建议先做功耗预算再买硬件。</p></div>
+          </li>
+        </ul>
+        <button class="comment-more" id="moreComments" type="button">展开更多讨论</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于黑科社区的常见问题</h2>
+        <p>新成员问得最多的几个问题，我们整理在这里，希望能帮你更快融入讨论。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">加入黑科社区需要满足什么条件？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>没有门槛。你只需要对科技产品或动手折腾感兴趣即可。我们更希望你在发帖时说明自己的使用场景，这样回复的建议才更有针对性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">帖子里的测评数据是真实测试的吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>社区要求作者说明测试环境与样品来源，审核团队会对关键结论抽查复核。凡是环境依赖较强的结论，我们会在帖中标注适用范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">我没有任何硬件基础，可以发帖提问吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当然可以。新手提问区是社区活跃度最高的板块之一。建议在提问时附上设备型号、已经尝试过的步骤和遇到的报错，能显著提高回复质量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">线下据点如何报名？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每月最后一个周末开放，活动主题会在社区动态中提前公布。报名需在对应帖子下留言并说明计划携带的设备，名额以现场工位数量为限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以投稿自己的改造项目吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>欢迎。点击页面底部的“投稿入口”即可提交，审核重点在于过程是否完整、失败尝试是否如实记录。通过后会获得社区推荐位。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2>订阅黑科社区每周精选</h2>
+          <p>每周四发送一期，内容是我们从上百篇帖子中挑出的实测与教程精华，不含推广信息，可随时退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">电子邮箱</label>
+            <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+            <button class="btn" type="submit">订阅</button>
+            <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>黑科社区</h3>
+        <p>黑科社区是一个由科技发烧友共建的中文交流平台，内容聚焦数码极客测评、开源硬件实践、装机改造与 AI 工具探索。我们坚持可复现、有边界、可讨论的内容原则。</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#topics">数码测评</a></li>
+          <li><a href="#topics">开源硬件</a></li>
+          <li><a href="#topics">装机改造</a></li>
+          <li><a href="#topics">AI 极客</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#about">社区概况</a></li>
+          <li><a href="#labs">极客实验室</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与社区</h3>
+        <ul>
+          <li><button class="comment-more" type="button" id="footerSubmit" style="color:#a9c2c6">投稿入口</button></li>
+          <li><button class="comment-more" type="button" id="footerReport" style="color:#a9c2c6">问题反馈</button></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑科社区 · 科技发烧友交流平台</span>
+      <span>本站内容来自社区成员共创，引用请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc" style="font-size:.9rem;color:var(--ink-2)"></p>
+    <label for="modalInput" style="position:absolute;left:-9999px">填写内容</label>
+    <textarea id="modalInput" placeholder="请简要描述你的设备型号、测试环境或想反馈的问题……"></textarea>
+    <div class="row">
+      <button class="btn line" type="button" id="modalCancel">取消</button>
+      <button class="btn solid" type="button" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 顶部进度条 + 回到顶部 */
+  const progress = document.getElementById('progress');
+  const toTop = document.getElementById('toTop');
+  function onScroll(){
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    const p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = p + '%';
+    toTop.classList.toggle('show', h.scrollTop > 400);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 移动端导航折叠 */
+  const menuToggle = document.getElementById('menuToggle');
+  const mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    const open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞、收藏、复制 */
+  document.querySelectorAll('.card').forEach(function(card){
+    const likeBtn = card.querySelector('.like');
+    const saveBtn = card.querySelector('.save');
+    const copyBtn = card.querySelector('.copy');
+    const numEl = card.querySelector('.num');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        const liked = likeBtn.classList.toggle('liked');
+        let n = parseInt(numEl.textContent, 10) || 0;
+        n = liked ? n + 1 : Math.max(0, n - 1);
+        numEl.textContent = n;
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        const saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '已收藏' : '收藏';
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        showToast(saved ? '已加入收藏夹' : '已取消收藏');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        const title = card.querySelector('h3') ? card.querySelector('h3').textContent.trim() : '黑科社区话题';
+        const text = 'https://www.heike-community.example/#topics — ' + title;
+        const done = function(){
+          copyBtn.classList.add('copied');
+          copyBtn.textContent = '已复制';
+          showToast('链接已复制，可分享给社区好友');
+          setTimeout(function(){
+            copyBtn.classList.remove('copied');
+            copyBtn.textContent = '复制链接';
+          }, 1800);
+        };
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+        }else{
+          fallbackCopy(text); done();
+        }
+      });
+    }
+  });
+  function fallbackCopy(text){
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分类筛选 + 搜索过滤 */
+  const grid = document.getElementById('topicGrid');
+  const cards = Array.from(grid.querySelectorAll('.card'));
+  const chips = Array.from(document.querySelectorAll('.filter-chip'));
+  const searchInput = document.getElementById('siteSearch');
+  const hint = document.getElementById('searchHint');
+  const countNum = document.getElementById('countNum');
+  const emptyNote = document.getElementById('emptyNote');
+  let activeCat = 'all';
+
+  function applyFilter(){
+    const kw = (searchInput.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(function(card){
+      const catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      const text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      const kwOk = !kw || text.indexOf(kw) !== -1;
+      const show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countNum.textContent = visible;
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+    if(kw){
+      hint.innerHTML = '搜索“<b>' + escapeHTML(kw) + '</b>”：命中 <b>' + visible + '</b> 个话题。';
+    }else{
+      hint.innerHTML = '当前展示 <b>' + visible + '</b> 个话题。';
+    }
+  }
+  function escapeHTML(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    const q = item.querySelector('.faq-q');
+    q.setAttribute('aria-expanded', 'false');
+    q.addEventListener('click', function(){
+      const open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  const moreBtn = document.getElementById('moreComments');
+  if(moreBtn){
+    moreBtn.addEventListener('click', function(){
+      const hidden = document.querySelectorAll('.comment-more-item');
+      if(hidden.length && hidden[0].hidden){
+        hidden.forEach(function(li){ li.hidden = false; });
+        moreBtn.textContent = '收起讨论';
+      }else{
+        hidden.forEach(function(li){ li.hidden = true; });
+        moreBtn.textContent = '展开更多讨论';
+      }
+    });
+  }
+
+  /* 订阅表单 */
+  const subForm = document.getElementById('subForm');
+  const subMsg = document.getElementById('subMsg');
+  const subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    const v = subEmail.value.trim();
+    const ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@mail.com';
+      subMsg.style.color = '#ffb380';
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期精选将在周四发送到你的邮箱。';
+    subMsg.style.color = 'var(--brand-3)';
+    subEmail.value = '';
+    showToast('订阅成功，已为你开启黑科社区每周精选');
+  });
+
+  /* 实验室进度条动画 */
+  const meters = document.querySelectorAll('.meter');
+  function fillMeters(){
+    meters.forEach(function(m){
+      const i = m.querySelector('i');
+      const v = parseInt(m.dataset.val, 10) || 0;
+      i.style.width = v + '%';
+    });
+  }
+  if('IntersectionObserver' in window){
+    const mo = new IntersectionObserver(function(entries, obs){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ fillMeters(); obs.disconnect(); }
+      });
+    }, {threshold:.3});
+    const labs = document.getElementById('labs');
+    if(labs) mo.observe(labs);
+  }else{
+    fillMeters();
+  }
+
+  /* 弹窗：加入 / 投稿 / 反馈 */
+  const mask = document.getElementById('modalMask');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalDesc = document.getElementById('modalDesc');
+  const modalInput = document.getElementById('modalInput');
+  const modalOk = document.getElementById('modalOk');
+  const modalCancel = document.getElementById('modalCancel');
+  let modalMode = 'join';
+
+  function openModal(mode){
+    modalMode = mode;
+    modalInput.value = '';
+    if(mode === 'join'){
+      modalTitle.textContent = '申请加入黑科社区';
+      modalDesc.textContent = '留下你最常折腾的方向和想加入的原因，审核通过后我们会把新人指南发送给你。';
+      modalInput.placeholder = '例如：喜欢拆解旧设备、想学习散热改造……';
+    }else if(mode === 'submit'){
+      modalTitle.textContent = '投稿入口';
+      modalDesc.textContent = '欢迎提交原创测评、改造实录或开源项目，请说明测试环境与样品来源，方便审核复核。';
+      modalInput.placeholder = '例如：设备型号、测试条件、结论与失败尝试……';
+    }else{
+      modalTitle.textContent = '问题反馈';
+      modalDesc.textContent = '遇到内容错误、数据存疑或社区使用问题，请描述具体情况，我们会尽快核实处理。';
+      modalInput.placeholder = '请描述你遇到的问题或需要复核的内容……';
+    }
+    mask.classList.add('show');
+    modalInput.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  const joinBtn = document.getElementById('joinBtn');
+  if(joinBtn) joinBtn.addEventListener('click', function(){ openModal('join'); });
+  const footerSubmit = document.getElementById('footerSubmit');
+  if(footerSubmit) footerSubmit.addEventListener('click', function(){ openModal('submit'); });
+  const footerReport = document.getElementById('footerReport');
+  if(footerReport) footerReport.addEventListener('click', function(){ openModal('report'); });
+
+  modalCancel.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  modalOk.addEventListener('click', function(){
+    const v = modalInput.value.trim();
+    if(v.length < 5){
+      showToast('请至少填写 5 个字，方便我们理解需求');
+      modalInput.focus();
+      return;
+    }
+    closeModal();
+    if(modalMode === 'join') showToast('申请已提交，请留意社区通知');
+    else if(modalMode === 'submit') showToast('投稿已提交，审核结果将在站内通知');
+    else showToast('反馈已收到，感谢你的帮助');
+  });
+
+})();
+</script>
+</body>
+</html>
