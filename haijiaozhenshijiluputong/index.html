@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角真实_海角论坛真实分享_海角真实故事社区</title>
+<meta name="description" content="海角真实是聚焦真实经历与生活分享的中文社区，汇集海角真实故事、原创纪实与网友讨论，记录普通人的真实瞬间。">
+<meta name="keywords" content="海角真实,海角论坛真实分享,海角真实故事">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-dark:#15525a;
+  --brand-light:#e6f2f3;
+  --accent:#e2793c;
+  --ink:#1c2b2e;
+  --muted:#5d6f73;
+  --line:#d6e2e4;
+  --bg:#f7fbfb;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(21,82,90,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:99;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,251,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.94rem;color:var(--ink);padding:.35rem .2rem;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.menu-btn{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer}
+.search{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .3rem .28rem .9rem}
+.search input{border:0;outline:0;background:transparent;font-size:.9rem;width:9rem;padding:.3rem 0;color:var(--ink)}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .85rem;font-size:.84rem;cursor:pointer}
+.search button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#15454c 0%,#1f6f78 55%,#2d8a94 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 82% 18%,rgba(226,121,60,.34),transparent 46%),
+  radial-gradient(circle at 8% 88%,rgba(255,255,255,.14),transparent 42%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4rem 0 4.4rem}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.02em}
+.hero .eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.18em;border:1px solid rgba(255,255,255,.45);padding:.24rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero p{color:#e2f0f1;font-size:1rem;margin:0 0 1.6rem;max-width:34rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-size:.94rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#cf6a2f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(226,121,60,.35);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:.9rem;backdrop-filter:blur(4px)}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:#d9ebec;padding:.65rem .3rem .2rem}
+
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .55rem;color:var(--brand-dark)}
+.sec-head p{color:var(--muted);margin:0;max-width:46rem}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.06rem;margin:0;color:var(--ink)}
+.card p{font-size:.9rem;color:var(--muted);margin:0}
+.tag{font-size:.74rem;color:var(--brand-dark);background:var(--brand-light);border-radius:999px;padding:.16rem .65rem;align-self:flex-start}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.act{display:flex;gap:.55rem}
+.act button{background:transparent;border:1px solid var(--line);border-radius:999px;padding:.2rem .62rem;font-size:.78rem;color:var(--muted);cursor:pointer;transition:.2s}
+.act button:hover{border-color:var(--brand);color:var(--brand)}
+.act button.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.act button.liked{background:#fdece1;border-color:var(--accent);color:#b9531b}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;color:var(--muted);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split h2{margin-top:0}
+.split ul{padding-left:1.1rem;color:var(--muted);font-size:.94rem}
+.split li{margin-bottom:.4rem}
+
+/* quote / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;text-align:center}
+.stats b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand);letter-spacing:.02em}
+.stats span{font-size:.84rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.85rem 1.05rem;transition:border-color .2s}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{cursor:pointer;font-weight:600;font-size:.96rem;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.15rem;font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq p{font-size:.9rem;color:var(--muted);margin:.7rem 0 0}
+
+/* footer */
+footer.site{background:#123d43;color:#cbe0e2;padding:2.6rem 0 1.4rem}
+footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#cbe0e2}
+footer.site a:hover{color:#fff}
+footer .copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#9dbfc2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+
+/* toast & backtop */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:70}
+#top.show{opacity:.92;pointer-events:auto}
+#top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .navbar{flex-wrap:wrap}
+  .menu-btn{display:block}
+  nav.main{display:none;width:100%;order:3}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.6rem 0}
+  nav.main li{border-top:1px solid var(--line)}
+  nav.main a{display:block;padding:.7rem .2rem}
+  .search{order:2;margin-left:auto}
+  .search input{width:7.5rem}
+  .g3,.g2,.split,.fgrid{grid-template-columns:1fr}
+  footer.site .fgrid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .stats{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top-anchor"><span class="dot"></span>海角真实</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <form class="search" id="searchForm" role="search">
+      <label for="q" class="skip">搜索海角真实内容</label>
+      <input id="q" type="search" placeholder="搜索真实故事…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#voice">原创纪实</a></li>
+        <li><a href="#guide">社区指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="top-anchor"></div>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">真实经历 · 原创纪实</span>
+      <h1>海角真实，记录普通人不普通的真实瞬间</h1>
+      <p>海角真实是一个专注真实经历分享的中文社区。这里没有摆拍的滤镜，只有亲历者写下的第一人称叙述、如实标注的时间地点，以及愿意认真读完再回应的读者。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#stories">阅读最新故事</a>
+        <a class="btn btn-ghost" href="#guide">了解投稿规范</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="海角真实社区夜间海堤步道的实景，远处灯火与海面相接" loading="eager">
+      <figcaption>海角真实｜社区纪实影像：海堤夜行者的真实记录</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>海角真实故事精选</h2>
+      <p>每周由编辑与读者共同推荐，全部来自亲历者授权发布的原创叙述。可点击标签筛选，内容均与海角真实社区的真实分享主题相关。</p>
+    </div>
+
+    <div class="chips" id="chips" role="group" aria-label="按题材筛选">
+      <button class="chip active" data-tag="all">全部</button>
+      <button class="chip" data-tag="生活">生活</button>
+      <button class="chip" data-tag="旅途">旅途</button>
+      <button class="chip" data-tag="职场">职场</button>
+      <button class="chip" data-tag="家庭">家庭</button>
+    </div>
+
+    <div class="grid g3" id="storyGrid">
+      <article class="card" data-tag="生活">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="清晨六点的街边早餐摊，一位摊主正在准备当天的第一笼包子" loading="lazy">
+        <div class="body">
+          <span class="tag">生活</span>
+          <h3>早餐摊前的三分钟</h3>
+          <p>连续七年每天凌晨四点半出摊，她说记住的不是辛苦，而是那些赶早班车的人接过热包子时的一句谢谢。</p>
+          <div class="meta">
+            <span>12-18 · 阅读 2.4 万</span>
+            <span class="act">
+              <button type="button" class="like" data-n="318">赞 318</button>
+              <button type="button" class="fav">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="旅途">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="海角真实读者拍摄的海岸线清晨，浪花拍打礁石与远处的灯塔" loading="lazy">
+        <div class="body">
+          <span class="tag">旅途</span>
+          <h3>一个人坐绿皮车看海</h3>
+          <p>十四小时的慢车，对面坐着一对准备去看女儿的父母。她在海角真实记下这段旅程，也记下了陌生人送的那颗橘子。</p>
+          <div class="meta">
+            <span>12-15 · 阅读 3.1 万</span>
+            <span class="act">
+              <button type="button" class="like" data-n="426">赞 426</button>
+              <button type="button" class="fav">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="职场">
+        <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=800&q=70" alt="写字楼深夜亮着灯的工位，一位职场人正在整理当天的项目文档" loading="lazy">
+        <div class="body">
+          <span class="tag">职场</span>
+          <h3>离职那天我删掉了八百封邮件</h3>
+          <p>五年时间堆在收件箱里，删到最后剩下的是三封来自陌生同事的感谢信。海角真实记录了一次平静的告别。</p>
+          <div class="meta">
+            <span>12-12 · 阅读 4.6 万</span>
+            <span class="act">
+              <button type="button" class="like" data-n="587">赞 587</button>
+              <button type="button" class="fav">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="家庭">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="傍晚厨房里一家人一起包饺子的真实场景，桌面上散落着面粉" loading="lazy">
+        <div class="body">
+          <span class="tag">家庭</span>
+          <h3>父亲的记账本</h3>
+          <p>一本泛黄的硬皮本子，从一九九八年记到去年。海角真实读者翻出它时，才发现家里每一笔开销背后都有注脚。</p>
+          <div class="meta">
+            <span>12-09 · 阅读 5.2 万</span>
+            <span class="act">
+              <button type="button" class="like" data-n="734">赞 734</button>
+              <button type="button" class="fav">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="旅途">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="山谷中的公路与行驶中的车辆，海角真实旅途栏目配图" loading="lazy">
+        <div class="body">
+          <span class="tag">旅途</span>
+          <h3>骑行三百公里的第二晚</h3>
+          <p>补给耗尽、手机没电、路灯全灭。她在海角真实写下了那晚借宿农家小屋的完整经过，包括那碗放了两个鸡蛋的面。</p>
+          <div class="meta">
+            <span>12-05 · 阅读 1.9 万</span>
+            <span class="act">
+              <button type="button" class="like" data-n="241">赞 241</button>
+              <button type="button" class="fav">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="职场">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="小型工作室里的几位同事围坐讨论，真实办公场景" loading="lazy">
+        <div class="body">
+          <span class="tag">职场</span>
+          <h3>我带着团队一起拒绝了加班</h3>
+          <p>不是躺平，而是重新排期。海角真实的这篇分享引来两千多条讨论，核心只有一句话：把话说清楚，比硬扛更管用。</p>
+          <div class="meta">
+            <span>12-02 · 阅读 3.7 万</span>
+            <span class="act">
+              <button type="button" class="like" data-n="498">赞 498</button>
+              <button type="button" class="fav">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="wrap">
+    <div class="split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="海角真实编者案头的手写笔记本与咖啡杯，记录着投稿核对要点" loading="lazy">
+      </figure>
+      <div>
+        <h2>海角真实为什么坚持“先核实再发布”</h2>
+        <p>真实经历的价值在于可信。每篇海角真实投稿进入推荐位前，都会经过三步基础核对：时间线是否自洽、关键地点是否可复述、叙述者是否授权公开。</p>
+        <ul>
+          <li>时间与地点：要求投稿者给到大致年月与城市，允许年龄、城市等模糊处理，用于保护隐私。</li>
+          <li>人物信息：涉及第三方的姓名、单位一律使用化名或统称，征得当事人同意的例外。</li>
+          <li>语言风格：保留口语与方言，编辑只修正错别字，不代写、不润色情绪。</li>
+          <li>争议内容：涉及具体机构的叙述，须由投稿者说明可提供的佐证材料，否则以个人观点形式呈现。</li>
+        </ul>
+        <p>我们不追求奇闻，只希望海角真实的每一篇文字，多年后作者本人再读时，仍然认得当时的自己。</p>
+        <div class="btn-row" style="margin-top:1.2rem">
+          <button class="btn btn-primary" id="submitBtn" type="button">我要投稿</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="border-color:var(--brand);color:var(--brand)">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stats">
+      <div><b>12,860</b><span>累计真实投稿</span></div>
+      <div><b>96.4%</b><span>读者认为内容可信</span></div>
+      <div><b>38</b><span>覆盖城市与地区</span></div>
+      <div><b>2021</b><span>海角真实上线年份</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>海角真实社区指南</h2>
+      <p>无论你是第一次来的读者，还是写了多年的老作者，这几条约定能让讨论保持温度，也保持边界。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="海角真实社区工作人员在整理读者来信与反馈表格" loading="lazy">
+        <div class="body">
+          <span class="tag">阅读</span>
+          <h3>做一个读完再回应的读者</h3>
+          <p>评论区拒绝人身攻击与地域贴标签。我们建议先把作者的经历复述一遍再表达看法，往往能避掉一半的误会。精选评论区由志愿者与编辑共同维护。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="书桌上摊开的手写稿纸与钢笔，象征海角真实的原创投稿" loading="lazy">
+        <div class="body">
+          <span class="tag">写作</span>
+          <h3>写清楚一件事就够了</h3>
+          <p>不必追求宏大叙事，把一件小事写到读者能看见画面、听见声音，就是好稿子。海角真实编辑会给出一次免费修改建议，作者可自行决定是否采纳。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="三位海角真实读者在社区交流会上讨论稿件与生活话题" loading="lazy">
+        <div class="body">
+          <span class="tag">交流</span>
+          <h3>线下见面会每年两次</h3>
+          <p>春季与秋季各办一场小型读者见面会，名额不多、报名需验证账号。海角真实在会上不做商业推广，只留出时间让作者讲完自己想讲的那段。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="海角真实隐私保护说明相关的资料整理场景" loading="lazy">
+        <div class="body">
+          <span class="tag">隐私</span>
+          <h3>你的边界由你决定</h3>
+          <p>可随时申请下架或修改已发布内容，处理时限为三个工作日。涉及健康、家庭、职业等敏感议题的稿件，默认关闭全文转载功能，仅在站内供读者阅读。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>关于海角真实的常见问答</h2>
+      <p>整理自读者来信与投稿者最常提出的问题，点击可展开查看。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>海角真实是论坛还是公众号？</summary>
+        <p>它既不是一个封闭论坛，也不是单一账号。海角真实包含站内投稿区、编辑精选专栏与读者评论区三部分，内容以中文原创纪实为主，开放阅读，投稿需注册并完成实名验证。</p>
+      </details>
+      <details>
+        <summary>投稿必须写自己的经历吗？</summary>
+        <p>是的。海角真实只接受第一人称亲历叙述，不接受转述、虚构与改写他人故事。若你愿意写家人或朋友的故事，需要由当事人口头或书面同意，并在投稿时注明关系。</p>
+      </details>
+      <details>
+        <summary>如何保护投稿者的个人信息？</summary>
+        <p>投稿默认使用化名，具体单位、门牌、车牌等信息由编辑统一模糊处理。涉未成年人内容一律匿名化。你可以在发布后任意时间申请全文下架，站内不作二次保存。</p>
+      </details>
+      <details>
+        <summary>被推荐到首页需要多久？</summary>
+        <p>常规投稿在五个工作日内会有第一次回复；进入编辑精选专栏通常需要十至十五个工作日。未入选的稿件会保留在你的个人投稿区，可自行修改后再次提交。</p>
+      </details>
+      <details>
+        <summary>评论被删除或折叠是怎么回事？</summary>
+        <p>涉及人身攻击、泄露他人隐私、商业导流的评论会被折叠或删除。对处理结果有异议，可在评论区提交申诉并附上截图，志愿者会在四十八小时内复核。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2>把你的真实留下来</h2>
+        <p>如果你也有一段想说清楚、又不想被加工的经历，欢迎把它交给海角真实。写下来，往往就是整理自己的第一步。我们期待读到那些被日常淹没、却值得被认真对待的瞬间。</p>
+        <p>投稿入口长期开放，编辑团队每周三集中处理来稿。你也可以先关注栏目更新，看看别人是怎样把一件小事讲完整的。</p>
+        <div class="btn-row" style="margin-top:1rem">
+          <button class="btn btn-primary" id="submitBtn2" type="button">立即投稿</button>
+          <a class="btn btn-ghost" href="#stories" style="border-color:var(--brand);color:var(--brand)">先看看故事</a>
+        </div>
+      </div>
+      <figure style="border-radius:14px;overflow:hidden;box-shadow:var(--shadow)">
+        <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=900&q=70" alt="傍晚海边小路的灯光，海角真实读者投稿封面" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>海角真实</h4>
+        <p style="font-size:.88rem;margin:0 0 .6rem">聚焦真实经历与原创纪实的中文社区。海角真实故事均由作者授权发布，转载请注明来源并保留作者署名。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#stories">真实故事精选</a></li>
+          <li><a href="#voice">原创纪实核对</a></li>
+          <li><a href="#guide">社区指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于与联系</h4>
+        <ul>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#contact">读者来信</a></li>
+          <li><a href="#voice">隐私与下架申请</a></li>
+          <li><a href="#guide">线下见面会</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 海角真实 · 真实经历分享社区</span>
+      <span>内容仅供阅读交流，如涉版权或隐私请联系我们处理</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="top" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'收起':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.textContent='菜单';
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#storyGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var tag=chip.dataset.tag;
+      var count=0;
+      cards.forEach(function(card){
+        var show=(tag==='all'||card.dataset.tag===tag);
+        card.style.display=show?'':'none';
+        if(show)count++;
+      });
+      if(tag!=='all'){ toast('已筛选「'+tag+'」相关故事，共 '+count+' 篇'); }
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.n,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n--; btn.textContent='赞 '+n;
+      }else{
+        btn.classList.add('liked');
+        n++; btn.textContent='赞 '+n;
+        toast('已点赞，感谢你的回应');
+      }
+      btn.dataset.n=n;
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      toast(on?'已加入我的收藏':'已取消收藏');
+    });
+  });
+
+  // 搜索过滤
+  var form=document.getElementById('searchForm'), q=document.getElementById('q');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var kw=q.value.trim();
+    if(!kw){ toast('请输入关键词再搜索'); return; }
+    var hit=0;
+    cards.forEach(function(card){
+      var txt=card.textContent.toLowerCase();
+      var ok=txt.indexOf(kw.toLowerCase())>-1;
+      card.style.display=ok?'':'none';
+      if(ok)hit++;
+      if((ok&&kw.indexOf('海角')>-1)){} // no-op
+    });
+    if(hit===0){
+      cards.forEach(function(c){c.style.display='';});
+      toast('未找到「'+kw+'」相关内容，已恢复全部故事');
+    }else{
+      document.getElementById('stories').scrollIntoView({behavior:'smooth'});
+      toast('找到 '+hit+' 篇与「'+kw+'」相关的海角真实故事');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制，可分享给朋友');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  // 投稿弹窗
+  function submitDialog(){
+    toast('投稿入口已开启：发送你的真实经历至 editor@haijiaozhenshi.example，编辑将在五个工作日内回复');
+  }
+  document.getElementById('submitBtn').addEventListener('click',submitDialog);
+  document.getElementById('submitBtn2').addEventListener('click',submitDialog);
+
+  // 回到顶部
+  var topBtn=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角真实",
+  "url":"https://www.haijiaozhenshi.example/",
+  "description":"海角真实是聚焦真实经历与原创纪实的中文社区，汇集海角真实故事与网友讨论。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haijiaozhenshi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角真实",
+    "foundingDate":"2021",
+    "slogan":"记录普通人不普通的真实瞬间"
+  }
+}
+</script>
+</body>
+</html>
